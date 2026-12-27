@@ -60,8 +60,12 @@ new JobPost(2, "Frontend Engineer", "React + Bootstrap expert", 2, new String[]{
 
 ## 🌐 Connect
 
-If you're learning backend development or building Spring Boot projects, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/mohan-lal-b79790126/).
+If you're learning backend development or building Spring Boot projects, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/mhnuk2007/).
 
 ---
 
 > Built with ❤️ using Spring Boot to reinforce MVC and data flow concepts.
+
+---
+
+**Mohan Lal** · [Portfolio](https://mhnuk2007.tech/) · [GitHub Profile](https://github.com/mhnuk2007)
